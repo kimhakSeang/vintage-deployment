@@ -1,0 +1,24 @@
+# Dev: publish ports on localhost + optional admin UIs (profile "tools")
+services:
+  postgres:
+    ports:
+      - "${BIND_ADDR:-127.0.0.1}:${POSTGRES_PORT:-5432}:5432"
+  redis:
+    ports:
+      - "${BIND_ADDR:-127.0.0.1}:${REDIS_PORT:-6379}:6379"
+  mongo:
+    ports:
+      - "${BIND_ADDR:-127.0.0.1}:${MONGO_PORT:-27017}:27017"
+
+  # Start with: ./deploy.sh dev up --profile tools
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    profiles: ["tools"]
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@local.dev
+      PGADMIN_DEFAULT_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "127.0.0.1:5050:80"
+    depends_on:
+      postgres:
+        condition: service_healthy

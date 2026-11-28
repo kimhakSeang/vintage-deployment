@@ -1,0 +1,117 @@
+2026-11-28 20:36:08 [INFO] [dev] Command: 'up' | env file: env/dev.env | override: docker-compose.dev.yml
+2026-11-28 20:36:08 [DEBUG] [dev] Docker context: desktop-linux
+2026-11-28 20:36:08 [DEBUG] [dev] Compose version: 2.40.3-desktop.1
+2026-11-28 20:36:08 [DEBUG] [dev] Project name: vintage-app-dev
+2026-11-28 20:36:08 [DEBUG] [dev] Extra args: <none>
+2026-11-28 20:36:08 [INFO] [dev] Scaling UP (starting services)...
+2026-11-28 20:36:08 [DEBUG] [dev] Profiles: <none>
+2026-11-28 20:36:08 [DEBUG] [dev] Containers (before up):
+2026-11-28 20:36:08 [DEBUG] [dev]   NAME      SERVICE   STATUS
+2026-11-28 20:36:08 [DEBUG] [dev] Executing: docker compose --env-file env/dev.env -f docker-compose.yml -f docker-compose.dev.yml up -d
+2026-11-28 20:36:09 [DEBUG] [dev] Finished with exit code 0 in 1s
+2026-11-28 20:36:09 [DEBUG] [dev] Containers (after up):
+2026-11-28 20:36:09 [DEBUG] [dev]   NAME                         SERVICE    STATUS
+2026-11-28 20:36:09 [DEBUG] [dev]   vintage-app-dev-mongo-1      mongo      Up Less than a second (health: starting)
+2026-11-28 20:36:09 [DEBUG] [dev]   vintage-app-dev-postgres-1   postgres   Up Less than a second (health: starting)
+2026-11-28 20:36:09 [DEBUG] [dev]   vintage-app-dev-redis-1      redis      Up Less than a second (health: starting)
+2026-11-28 20:36:09 [INFO] [dev] UP finished: 3 container(s) running in this project
+2026-11-28 20:36:09 [INFO] [dev] Done: 'up' completed successfully
+2026-11-28 20:48:11 [INFO] [dev] Command: 'down' | env file: env/dev.env | override: docker-compose.dev.yml
+2026-11-28 20:48:11 [DEBUG] [dev] Docker context: desktop-linux
+2026-11-28 20:48:11 [DEBUG] [dev] Compose version: 2.40.3-desktop.1
+2026-11-28 20:48:11 [DEBUG] [dev] Project name: vintage-app-dev
+2026-11-28 20:48:11 [DEBUG] [dev] Extra args: <none>
+2026-11-28 20:48:11 [INFO] [dev] Scaling DOWN (stopping services)... currently running: 3
+2026-11-28 20:48:11 [DEBUG] [dev] Containers (before down):
+2026-11-28 20:48:11 [DEBUG] [dev]   NAME                         SERVICE    STATUS
+2026-11-28 20:48:11 [DEBUG] [dev]   vintage-app-dev-mongo-1      mongo      Up 12 minutes (healthy)
+2026-11-28 20:48:11 [DEBUG] [dev]   vintage-app-dev-postgres-1   postgres   Up 12 minutes (healthy)
+2026-11-28 20:48:11 [DEBUG] [dev]   vintage-app-dev-redis-1      redis      Up 12 minutes (healthy)
+2026-11-28 20:48:11 [DEBUG] [dev] Executing: docker compose --env-file env/dev.env -f docker-compose.yml -f docker-compose.dev.yml down
+2026-11-28 20:48:12 [DEBUG] [dev] Finished with exit code 0 in 1s
+2026-11-28 20:48:12 [DEBUG] [dev] Containers (after down):
+2026-11-28 20:48:12 [DEBUG] [dev]   NAME      SERVICE   STATUS
+2026-11-28 20:48:12 [INFO] [dev] DOWN finished: no compose containers left running
+2026-11-28 20:48:12 [INFO] [dev] Done: 'down' completed successfully
+2026-11-28 20:48:33 [INFO] [dev] Command: 'up' | env file: env/dev.env | override: docker-compose.dev.yml
+2026-11-28 20:48:33 [DEBUG] [dev] Docker context: desktop-linux
+2026-11-28 20:48:33 [DEBUG] [dev] Compose version: 2.40.3-desktop.1
+2026-11-28 20:48:33 [DEBUG] [dev] Project name: vintage-app-de
+2026-11-28 20:48:33 [DEBUG] [dev] Extra args: <none>
+2026-11-28 20:48:33 [INFO] [dev] Scaling UP (starting services)...
+2026-11-28 20:48:33 [DEBUG] [dev] Profiles: <none>
+2026-11-28 20:48:33 [DEBUG] [dev] Containers (before up):
+2026-11-28 20:48:33 [DEBUG] [dev]   NAME      SERVICE   STATUS
+2026-11-28 20:48:33 [DEBUG] [dev] Executing: docker compose --env-file env/dev.env -f docker-compose.yml -f docker-compose.dev.yml up -d
+2026-11-28 20:48:33 [DEBUG] [dev] Finished with exit code 0 in 0s
+2026-11-28 20:48:33 [DEBUG] [dev] Containers (after up):
+2026-11-28 20:48:33 [DEBUG] [dev]   NAME                        SERVICE    STATUS
+2026-11-28 20:48:33 [DEBUG] [dev]   vintage-app-de-mongo-1      mongo      Up Less than a second (health: starting)
+2026-11-28 20:48:33 [DEBUG] [dev]   vintage-app-de-postgres-1   postgres   Up Less than a second (health: starting)
+2026-11-28 20:48:33 [DEBUG] [dev]   vintage-app-de-redis-1      redis      Up Less than a second (health: starting)
+2026-11-28 20:48:33 [INFO] [dev] UP finished: 3 container(s) running in this project
+2026-11-28 20:48:33 [INFO] [dev] Done: 'up' completed successfully
+2026-11-28 20:48:48 [INFO] [dev] Command: 'up' | env file: env/dev.env | override: docker-compose.dev.yml
+2026-11-28 20:48:48 [DEBUG] [dev] Docker context: desktop-linux
+2026-11-28 20:48:48 [DEBUG] [dev] Compose version: 2.40.3-desktop.1
+2026-11-28 20:48:48 [DEBUG] [dev] Project name: vintage-app-dev
+2026-11-28 20:48:48 [DEBUG] [dev] Extra args: <none>
+2026-11-28 20:48:48 [INFO] [dev] Scaling UP (starting services)...
+2026-11-28 20:48:48 [DEBUG] [dev] Profiles: <none>
+2026-11-28 20:48:48 [DEBUG] [dev] Containers (before up):
+2026-11-28 20:48:49 [DEBUG] [dev]   NAME      SERVICE   STATUS
+2026-11-28 20:48:49 [DEBUG] [dev] Executing: docker compose --env-file env/dev.env -f docker-compose.yml -f docker-compose.dev.yml up -d
+2026-11-28 20:48:49 [DEBUG] [dev] Finished with exit code 1 in 0s
+2026-11-28 20:48:49 [ERROR] [dev] Failed with exit code 1 at line 76
+2026-11-28 20:49:16 [INFO] [dev] Command: 'down' | env file: env/dev.env | override: docker-compose.dev.yml
+2026-11-28 20:49:16 [DEBUG] [dev] Docker context: desktop-linux
+2026-11-28 20:49:16 [DEBUG] [dev] Compose version: 2.40.3-desktop.1
+2026-11-28 20:49:16 [DEBUG] [dev] Project name: vintage-app-dev
+2026-11-28 20:49:16 [DEBUG] [dev] Extra args: <none>
+2026-11-28 20:49:16 [INFO] [dev] Scaling DOWN (stopping services)... currently running: 0
+2026-11-28 20:49:16 [DEBUG] [dev] Containers (before down):
+2026-11-28 20:49:16 [DEBUG] [dev]   NAME                         SERVICE    STATUS
+2026-11-28 20:49:16 [DEBUG] [dev]   vintage-app-dev-mongo-1      mongo      Created
+2026-11-28 20:49:16 [DEBUG] [dev]   vintage-app-dev-postgres-1   postgres   Created
+2026-11-28 20:49:16 [DEBUG] [dev]   vintage-app-dev-redis-1      redis      Created
+2026-11-28 20:49:16 [DEBUG] [dev] Executing: docker compose --env-file env/dev.env -f docker-compose.yml -f docker-compose.dev.yml down
+2026-11-28 20:49:17 [DEBUG] [dev] Finished with exit code 0 in 1s
+2026-11-28 20:49:17 [DEBUG] [dev] Containers (after down):
+2026-11-28 20:49:17 [DEBUG] [dev]   NAME      SERVICE   STATUS
+2026-11-28 20:49:17 [INFO] [dev] DOWN finished: no compose containers left running
+2026-11-28 20:49:17 [INFO] [dev] Done: 'down' completed successfully
+2026-11-28 20:49:49 [INFO] [dev] Command: 'down' | env file: env/dev.env | override: docker-compose.dev.yml
+2026-11-28 20:49:49 [DEBUG] [dev] Docker context: desktop-linux
+2026-11-28 20:49:49 [DEBUG] [dev] Compose version: 2.40.3-desktop.1
+2026-11-28 20:49:49 [DEBUG] [dev] Project name: vintage-app-de
+2026-11-28 20:49:49 [DEBUG] [dev] Extra args: <none>
+2026-11-28 20:49:50 [INFO] [dev] Scaling DOWN (stopping services)... currently running: 3
+2026-11-28 20:49:50 [DEBUG] [dev] Containers (before down):
+2026-11-28 20:49:50 [DEBUG] [dev]   NAME                        SERVICE    STATUS
+2026-11-28 20:49:50 [DEBUG] [dev]   vintage-app-de-mongo-1      mongo      Up About a minute (healthy)
+2026-11-28 20:49:50 [DEBUG] [dev]   vintage-app-de-postgres-1   postgres   Up About a minute (healthy)
+2026-11-28 20:49:50 [DEBUG] [dev]   vintage-app-de-redis-1      redis      Up About a minute (healthy)
+2026-11-28 20:49:50 [DEBUG] [dev] Executing: docker compose --env-file env/dev.env -f docker-compose.yml -f docker-compose.dev.yml down
+2026-11-28 20:49:50 [DEBUG] [dev] Finished with exit code 0 in 0s
+2026-11-28 20:49:50 [DEBUG] [dev] Containers (after down):
+2026-11-28 20:49:50 [DEBUG] [dev]   NAME      SERVICE   STATUS
+2026-11-28 20:49:51 [INFO] [dev] DOWN finished: no compose containers left running
+2026-11-28 20:49:51 [INFO] [dev] Done: 'down' completed successfully
+2026-11-28 20:55:31 [INFO] [dev] Command: 'log' | env file: env/dev.env | override: docker-compose.dev.yml
+2026-11-28 20:55:31 [DEBUG] [dev] Docker context: desktop-linux
+2026-11-28 20:55:31 [DEBUG] [dev] Compose version: 2.40.3-desktop.1
+2026-11-28 20:55:31 [DEBUG] [dev] Project name: vintage-app-dev
+2026-11-28 20:55:31 [DEBUG] [dev] Extra args: <none>
+2026-11-28 20:55:31 [INFO] [dev] Running pass-through command: log
+2026-11-28 20:55:31 [DEBUG] [dev] Executing: docker compose --env-file env/dev.env -f docker-compose.yml -f docker-compose.dev.yml log
+2026-11-28 20:55:31 [DEBUG] [dev] Finished with exit code 1 in 0s
+2026-11-28 20:55:31 [ERROR] [dev] Failed with exit code 1 at line 76
+2026-11-28 20:56:08 [INFO] [dev] Command: 'logs' | env file: env/dev.env | override: docker-compose.dev.yml
+2026-11-28 20:56:08 [DEBUG] [dev] Docker context: desktop-linux
+2026-11-28 20:56:08 [DEBUG] [dev] Compose version: 2.40.3-desktop.1
+2026-11-28 20:56:08 [DEBUG] [dev] Project name: vintage-app-dev
+2026-11-28 20:56:08 [DEBUG] [dev] Extra args: <none>
+2026-11-28 20:56:08 [INFO] [dev] Running pass-through command: logs
+2026-11-28 20:56:08 [DEBUG] [dev] Executing: docker compose --env-file env/dev.env -f docker-compose.yml -f docker-compose.dev.yml logs
+2026-11-28 20:56:10 [DEBUG] [dev] Finished with exit code 0 in 2s
+2026-11-28 20:56:10 [INFO] [dev] Done: 'logs' completed successfully

@@ -1,0 +1,31 @@
+2026-11-28 20:30:38 [INFO] [dev] Command: 'down' | env file: env/dev.env | override: docker-compose.dev.yml
+2026-11-28 20:30:38 [DEBUG] [dev] Docker context: desktop-linux
+2026-11-28 20:30:39 [DEBUG] [dev] Compose version: 2.40.3-desktop.1
+2026-11-28 20:30:39 [DEBUG] [dev] Project name: vintage-app
+2026-11-28 20:30:39 [DEBUG] [dev] Extra args: <none>
+2026-11-28 20:30:39 [INFO] [dev] Scaling DOWN (stopping services)... currently running: 0
+2026-11-28 20:30:39 [DEBUG] [dev] Containers (before down):
+2026-11-28 20:30:39 [DEBUG] [dev]   NAME      SERVICE   STATUS
+2026-11-28 20:30:39 [DEBUG] [dev] Executing: docker compose --env-file env/dev.env -f docker-compose.yml -f docker-compose.dev.yml down
+2026-11-28 20:30:39 [DEBUG] [dev] Finished with exit code 0 in 0s
+2026-11-28 20:30:39 [DEBUG] [dev] Containers (after down):
+2026-11-28 20:30:39 [DEBUG] [dev]   NAME      SERVICE   STATUS
+2026-11-28 20:30:39 [INFO] [dev] DOWN finished: no compose containers left running
+2026-11-28 20:30:39 [INFO] [dev] Done: 'down' completed successfully
+2026-11-28 20:32:36 [INFO] [dev] Command: 'down' | env file: env/dev.env | override: docker-compose.dev.yml
+2026-11-28 20:32:36 [DEBUG] [dev] Docker context: desktop-linux
+2026-11-28 20:32:36 [DEBUG] [dev] Compose version: 2.40.3-desktop.1
+2026-11-28 20:32:36 [DEBUG] [dev] Project name: myapp-dev
+2026-11-28 20:32:36 [DEBUG] [dev] Extra args: <none>
+2026-11-28 20:32:36 [INFO] [dev] Scaling DOWN (stopping services)... currently running: 3
+2026-11-28 20:32:36 [DEBUG] [dev] Containers (before down):
+2026-11-28 20:32:36 [DEBUG] [dev]   NAME                   SERVICE    STATUS
+2026-11-28 20:32:36 [DEBUG] [dev]   myapp-dev-mongo-1      mongo      Up 4 hours (healthy)
+2026-11-28 20:32:36 [DEBUG] [dev]   myapp-dev-postgres-1   postgres   Up 4 hours (healthy)
+2026-11-28 20:32:36 [DEBUG] [dev]   myapp-dev-redis-1      redis      Up 4 hours (healthy)
+2026-11-28 20:32:36 [DEBUG] [dev] Executing: docker compose --env-file env/dev.env -f docker-compose.yml -f docker-compose.dev.yml down
+2026-11-28 20:32:37 [DEBUG] [dev] Finished with exit code 0 in 1s
+2026-11-28 20:32:37 [DEBUG] [dev] Containers (after down):
+2026-11-28 20:32:37 [DEBUG] [dev]   NAME      SERVICE   STATUS
+2026-11-28 20:32:37 [INFO] [dev] DOWN finished: no compose containers left running
+2026-11-28 20:32:37 [INFO] [dev] Done: 'down' completed successfully

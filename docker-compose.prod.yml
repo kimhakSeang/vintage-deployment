@@ -1,0 +1,30 @@
+# Prod: no published ports (reach DBs from other containers on the same
+# network), resource limits, and log rotation.
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "5"
+
+services:
+  postgres:
+    logging: *logging
+    deploy:
+      resources:
+        limits:
+          cpus: "${POSTGRES_CPUS:-2}"
+          memory: ${POSTGRES_MEM:-2g}
+  redis:
+    logging: *logging
+    deploy:
+      resources:
+        limits:
+          cpus: "${REDIS_CPUS:-1}"
+          memory: ${REDIS_MEM:-512m}
+  mongo:
+    logging: *logging
+    deploy:
+      resources:
+        limits:
+          cpus: "${MONGO_CPUS:-2}"
+          memory: ${MONGO_MEM:-2g}
